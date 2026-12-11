@@ -1,0 +1,54 @@
+BTC Tomorrow: The Sharpest One-Line Call — REWRITE candidates
+Competition: u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
+Previous entry ranked 610 of 2812 (Friday $51,200 close — stale and generic).
+Market facts used (researched 2026-12-12 WIB): BTC about $46,687 late 11 Dec UTC,
+down from $50,433 close 9 Dec and $46,920 close 10 Dec; Friday low $45,649 broke
+Monday's $45,868 low; $46,000 immediate support, a close below puts the $40,800
+December low back in play; US spot BTC ETFs $41.05M net outflow 10 Dec ending a
+three-day $809M inflow streak (week still about +$768M); Fed hiked 25bp to
+4.00-4.25% on 9 Dec, November core CPI hot at 3.7%; about $381M liquidations in
+24h, over 70% longs. Call is for tomorrow, Saturday 12 Dec 2026 (thin weekend book,
+no ETF session, no macro print — so the catalyst must be flows/liquidations/levels).
+
+Candidate lines (winner pattern: one concrete specific detail, a clear mechanism,
+a second twist in the final words):
+
+1. (144 chars) BTC closes Saturday at $45,380, below $46,000 support: $381M in mostly-long liquidations leaves no weekend bid, and $40,800 stops being history.
+2. (133 chars) BTC closes Saturday at $44,920 as Friday's $45,649 low gives way: thin weekend liquidity turns broken $46,000 support into air below.
+3. (126 chars) Saturday close: $47,850. The $41.05M ETF outflow ends the streak, not the bid: $768M of weekly inflows buys the $45,649 flush.
+4. (132 chars) BTC closes Saturday at $45,610, under Friday's $45,649 low: $46,000 support is gone and December's $40,800 low is next, not a floor.
+5. (133 chars) BTC closes Saturday at $46,240, pinned under $46,920: hot 3.7% core CPI after the Fed's 25bp hike leaves no buyer to reclaim $47,000.
+6. (141 chars) BTC closes Saturday at $44,760: over 70% of $381M in liquidations were longs, and the thin weekend book finishes what Friday's break started.
+
+Pairwise comparison (specificity / mechanism / twist):
+
+- 1 vs 2: Both exact Saturday closes below $46,000. 2's mechanism (thin weekend
+  liquidity) is clean but generic — every Saturday is thin. 1 names the dated flows
+  figure ($381M, mostly longs) that explains why there is no bid, and its final
+  twist ($40,800 stops being history) lands harder than "air below". 1 wins.
+- 1 vs 3: 3 is contrarian-bullish and specific ($41.05M / $768M), but it is two
+  sentences, breaking the one-sentence brief, and a $47,850 close fights the fresh
+  lower low ($45,649 under Monday's $45,868) with no Saturday ETF session to buy.
+  1 wins on format, direction and conviction.
+- 1 vs 4: 4 is sharp and its "next, not a floor" twist is good, but $45,610 sits
+  only $39 under Friday's low — a timid call that barely breaks anything, and it
+  names no flows catalyst, only a level. 1 commits further ($45,380) and adds the
+  $381M liquidation mechanism. 1 wins.
+- 1 vs 5: 5's catalyst (3.7% core CPI, 25bp hike) is already two sessions old and
+  its $46,240 close is a pinned, directionless call — the hedge the judge punishes.
+  1 is fresher and unambiguous. 1 wins.
+- 1 vs 6: Closest contest; both use the $381M liquidation flush. 6's $44,760 is a
+  bigger break but its ending ("finishes what Friday's break started") is vague
+  about what comes next, and it never names the $46,000 support being lost. 1 names
+  the level, the side of it, and the next level in play ($40,800). 1 wins.
+- 2 vs 6: 6's dated liquidation figure beats 2's generic thin-book claim.
+- 4 vs 2: 4's twist beats 2's, but 2's deeper close shows more conviction.
+- 3 vs 5: 3 has fresher flows numbers; 5's macro is stale. Both lose to 1/6/2/4.
+Ranking: 1 > 6 > 2 > 4 > 3 > 5.
+
+Pick: candidate 1 (144 characters). It gives an exact dated close ($45,380,
+Saturday), states the side of the key level ($46,000 support, below it), names one
+specific catalyst with a figure ($381M in mostly-long liquidations leaving no
+weekend bid), carries full downside conviction with no hedge, and ends on the
+twist that the $40,800 December low stops being history. Unlike the previous
+$51,200 entry, every number is current as of 11-12 Dec.
