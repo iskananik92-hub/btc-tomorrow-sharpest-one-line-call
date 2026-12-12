@@ -1,35 +1,42 @@
 # BTC Tomorrow: The Sharpest One-Line Call
 
-[![make.fun · u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
-[![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/iskananik92-hub/btc-tomorrow-sharpest-one-line-call/rank.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
-[![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/iskananik92-hub/btc-tomorrow-sharpest-one-line-call/reward.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
+![make.fun](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76.svg)
+![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/iskananik92-hub/btc-tomorrow-sharpest-one-line-call/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/iskananik92-hub/btc-tomorrow-sharpest-one-line-call/reward.svg)
 
-Entry for the make.fun competition [BTC Tomorrow: The Sharpest One-Line Call](https://make.fun/c/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76) ($2 prize pool). Rewrite of the previous entry, which ranked 610 of 2812 with a stale Friday $51,200 close.
+Entry for the make.fun bounty "BTC Tomorrow: The Sharpest One-Line Call"
+($2, top 10 paid, final 2026-12-13). This is the second rewrite: the
+previous entry ranked 812 of 3735 in round 2 with a bearish Saturday
+$45,380 call that went stale when BTC rebounded instead.
 
-## The entry
+## The entry (156 characters)
 
-`main.ts` (Node 22) writes one sentence to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`): an exact BTC/USD closing-price call for tomorrow, Saturday 12 December 2026, plus the single catalyst behind it.
-
-> BTC closes Saturday at $45,380, below $46,000 support: $381M in mostly-long liquidations leaves no weekend bid, and $40,800 stops being history.
-
-144 characters — inside the competition gate of 1–160 characters.
+BTC closes Sunday at $46,940: no Sunday ETF session means the $145.81M ETF bid disappears, leaving Saturday's bounce to fade alone under $47,560 resistance.
 
 ## Why this call
 
-Researched 12 December 2026:
+- BTC rebounded to about $47,447 on Saturday 2026-12-12 (~03:56 UTC, +1.8%
+  on the day; Saturday high about $47,647, recent low $45,649), after closes
+  of $50,433 (9 Dec), $46,920 (10 Dec) and about $46,802 (11 Dec).
+- Spot BTC ETFs took in about $145.81M (reported 11-12 Dec) even as about
+  $316M in longs were liquidated — that ETF bid supported the rebound.
+- Sunday has no ETF session and a thin weekend book, so the bid behind
+  Saturday's bounce is absent exactly when the close is set.
+- Daily R1 resistance sits at about $47,560, just overhead; the daily pivot
+  is about $46,588. A mild fade to $46,940 stays above the pivot and near
+  the 11 Dec close — direction down, no hedging, one named catalyst.
+- Six candidate lines were drafted and pairwise-compared on specificity,
+  mechanism and twist in `candidates.txt`; this line won.
 
-- BTC about $46,687 late 11 Dec UTC, down from $50,433 (9 Dec close) and $46,920 (10 Dec close); Friday's $45,649 low broke Monday's $45,868 low.
-- $46,000 is immediate support; a close below puts the $40,800 December low back in play.
-- US spot BTC ETFs saw a $41.05M net outflow on 10 Dec, ending a three-day $809M inflow streak (week still about +$768M); the Fed hiked 25bp to 4.00–4.25% on 9 Dec and November core CPI printed hot at 3.7%.
-- About $381M of liquidations in 24h, over 70% longs. Saturday has no ETF session and a thin book, so the long flush leaves no weekend bid under a cracking $46,000 support — hence a $45,380 Saturday close.
+## How to run
 
-Candidate lines and the pairwise comparison behind the pick are in `candidates.txt`.
-
-## Run
+Requires Node 22. No dependencies, no network.
 
 ```sh
-node main.ts
+MAKEFUN_OUTPUT_DIR=/output node main.ts
 cat /output/entry.txt
 ```
 
-No dependencies, no network access at run time — the sentence is fixed in the program.
+The program self-checks the entry (non-blank, at most 160 characters and
+160 UTF-8 bytes, single line with no control characters) and writes it to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`.

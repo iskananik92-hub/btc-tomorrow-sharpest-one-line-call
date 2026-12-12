@@ -1,54 +1,73 @@
-BTC Tomorrow: The Sharpest One-Line Call — REWRITE candidates
+BTC Tomorrow: The Sharpest One-Line Call — second rewrite candidates
 Competition: u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
-Previous entry ranked 610 of 2812 (Friday $51,200 close — stale and generic).
-Market facts used (researched 2026-12-12 WIB): BTC about $46,687 late 11 Dec UTC,
-down from $50,433 close 9 Dec and $46,920 close 10 Dec; Friday low $45,649 broke
-Monday's $45,868 low; $46,000 immediate support, a close below puts the $40,800
-December low back in play; US spot BTC ETFs $41.05M net outflow 10 Dec ending a
-three-day $809M inflow streak (week still about +$768M); Fed hiked 25bp to
-4.00-4.25% on 9 Dec, November core CPI hot at 3.7%; about $381M liquidations in
-24h, over 70% longs. Call is for tomorrow, Saturday 12 Dec 2026 (thin weekend book,
-no ETF session, no macro print — so the catalyst must be flows/liquidations/levels).
+Target: exact BTC/USD close for Sunday 13 December 2026 + one specific catalyst.
+Gate: 1-160 characters, single sentence/line, English.
+Context: previous entry ranked 812 of 3735 in round 2 with a stale bearish
+Saturday $45,380 call; BTC instead rebounded to about $47,447 on Saturday
+(2026-12-12 ~03:56 UTC, +1.8% on the day, Saturday high about $47,647),
+with daily pivot about $46,588 and R1 about $47,560.
 
-Candidate lines (winner pattern: one concrete specific detail, a clear mechanism,
-a second twist in the final words):
+CANDIDATES (each one sentence, exact Sunday close + one catalyst)
 
-1. (144 chars) BTC closes Saturday at $45,380, below $46,000 support: $381M in mostly-long liquidations leaves no weekend bid, and $40,800 stops being history.
-2. (133 chars) BTC closes Saturday at $44,920 as Friday's $45,649 low gives way: thin weekend liquidity turns broken $46,000 support into air below.
-3. (126 chars) Saturday close: $47,850. The $41.05M ETF outflow ends the streak, not the bid: $768M of weekly inflows buys the $45,649 flush.
-4. (132 chars) BTC closes Saturday at $45,610, under Friday's $45,649 low: $46,000 support is gone and December's $40,800 low is next, not a floor.
-5. (133 chars) BTC closes Saturday at $46,240, pinned under $46,920: hot 3.7% core CPI after the Fed's 25bp hike leaves no buyer to reclaim $47,000.
-6. (141 chars) BTC closes Saturday at $44,760: over 70% of $381M in liquidations were longs, and the thin weekend book finishes what Friday's break started.
+A (156 chars): BTC closes Sunday at $46,940: no Sunday ETF session means the $145.81M ETF bid disappears, leaving Saturday's bounce to fade alone under $47,560 resistance.
+B (150 chars): BTC closes Sunday at $46,720: $47,560 R1 resistance caps Saturday's bounce, and Sunday's thin weekend book slides price back toward the $46,588 pivot.
+C (142 chars): BTC closes Sunday at $48,120: $145.81M in spot ETF inflows after $316M of long liquidations squeezes a washed-out market back through $47,560.
+D (149 chars): BTC closes Sunday at $48,340: Fear & Greed at 5-7 marks capitulation after $316M in long liquidations, and a Sunday squeeze runs stops above $47,647.
+E (158 chars): BTC closes Sunday at $47,890: Saturday's -6.3% difficulty adjustment cuts miner sell pressure while Fear & Greed at 5-7 says extreme fear has no sellers left.
+F (154 chars): BTC closes Sunday at $45,980: the Fed's 25bp hike to 4.00-4.25% and 3.7% core CPI keep yields hostile, so Sunday's thin book gives back Saturday's bounce.
 
-Pairwise comparison (specificity / mechanism / twist):
+PAIRWISE COMPARISON (specificity / mechanism / twist)
 
-- 1 vs 2: Both exact Saturday closes below $46,000. 2's mechanism (thin weekend
-  liquidity) is clean but generic — every Saturday is thin. 1 names the dated flows
-  figure ($381M, mostly longs) that explains why there is no bid, and its final
-  twist ($40,800 stops being history) lands harder than "air below". 1 wins.
-- 1 vs 3: 3 is contrarian-bullish and specific ($41.05M / $768M), but it is two
-  sentences, breaking the one-sentence brief, and a $47,850 close fights the fresh
-  lower low ($45,649 under Monday's $45,868) with no Saturday ETF session to buy.
-  1 wins on format, direction and conviction.
-- 1 vs 4: 4 is sharp and its "next, not a floor" twist is good, but $45,610 sits
-  only $39 under Friday's low — a timid call that barely breaks anything, and it
-  names no flows catalyst, only a level. 1 commits further ($45,380) and adds the
-  $381M liquidation mechanism. 1 wins.
-- 1 vs 5: 5's catalyst (3.7% core CPI, 25bp hike) is already two sessions old and
-  its $46,240 close is a pinned, directionless call — the hedge the judge punishes.
-  1 is fresher and unambiguous. 1 wins.
-- 1 vs 6: Closest contest; both use the $381M liquidation flush. 6's $44,760 is a
-  bigger break but its ending ("finishes what Friday's break started") is vague
-  about what comes next, and it never names the $46,000 support being lost. 1 names
-  the level, the side of it, and the next level in play ($40,800). 1 wins.
-- 2 vs 6: 6's dated liquidation figure beats 2's generic thin-book claim.
-- 4 vs 2: 4's twist beats 2's, but 2's deeper close shows more conviction.
-- 3 vs 5: 3 has fresher flows numbers; 5's macro is stale. Both lose to 1/6/2/4.
-Ranking: 1 > 6 > 2 > 4 > 3 > 5.
+A vs B: Both fade Saturday's bounce under $47,560. A wins on specificity
+  ($145.81M flows figure plus the scheduled no-Sunday-ETF-session fact) and
+  on mechanism (the bid that supported the rebound is absent on Sunday, so a
+  thin book fades); B's R1/pivot levels are precise but purely technical,
+  with no Sunday-specific driver. A's closing twist "fade alone under
+  $47,560 resistance" beats B's flatter "toward the $46,588 pivot".
+A vs C: Same $145.81M figure, opposite directions. C needs the inflow to
+  keep working on a day with no ETF session; A uses the calendar correctly —
+  the inflow is reported, the Sunday session does not exist. A wins on
+  mechanism and timing; C's "washed-out market" is vaguer than A's twist.
+A vs D: D's capitulation squeeze is vivid and $47,647 (Saturday high) is a
+  concrete trigger, but Fear & Greed 5-7 plus liquidations is sentiment, not
+  a Sunday catalyst, and $48,340 demands a large thin-book move up. A wins
+  on catalyst specificity and plausibility of the exact close.
+A vs E: E stacks two catalysts (difficulty adjustment and Fear & Greed) and
+  its miner-selling mechanism is an inference, not a supplied fact. A keeps
+  one catalyst and one mechanism. A wins clearly.
+A vs F: F repeats the failed bearish thesis at $45,980 using Wednesday's Fed
+  hike and November CPI — stale catalysts that Saturday's rebound already
+  traded through. A is bearish only mildly ($46,940, still above the $46,588
+  pivot and near the 11 Dec close) and for a Sunday-specific reason. A wins.
+B vs C: B's levels are exact and its fade fits the thin Sunday book; C's
+  squeeze fights the missing Sunday ETF bid. B ahead on mechanism, C ahead
+  on flows specificity — B edges it.
+B vs D: B is a measured fade to near-pivot; D is a bigger, sentiment-driven
+  jump. B wins on mechanism, D on twist; B ahead overall.
+C vs D: Both bullish squeezes. C has the harder number ($145.81M inflows)
+  and a defined level to break ($47,560); D relies on sentiment extremes.
+  C wins on specificity.
+C vs E: C's flows mechanism is concrete; E's difficulty mechanism is
+  speculative and double-catalyst. C wins.
+C vs F: C uses fresh flows; F uses stale macro. C wins.
+D vs E: D's capitulation twist ("runs stops above $47,647") is sharper than
+  E's "no sellers left", and D stays closer to one mechanism. D wins.
+D vs F: D at least prices Saturday's rebound continuing; F ignores it.
+  D wins.
+E vs F: E is fresher (Saturday difficulty adjustment) than F's Wednesday
+  macro, but both are weak; E edges F.
+B vs E, B vs F: B's exact R1/pivot levels and Sunday-book mechanism beat
+  both stale/speculative alternatives. B wins both.
 
-Pick: candidate 1 (144 characters). It gives an exact dated close ($45,380,
-Saturday), states the side of the key level ($46,000 support, below it), names one
-specific catalyst with a figure ($381M in mostly-long liquidations leaving no
-weekend bid), carries full downside conviction with no hedge, and ends on the
-twist that the $40,800 December low stops being history. Unlike the previous
-$51,200 entry, every number is current as of 11-12 Dec.
+FINAL RANKING
+1. A — Sunday ETF-session absence + $145.81M bid disappearing; clearest
+   Sunday-specific mechanism, exact level in the twist. (156 chars)
+2. B — precise R1/pivot technical fade, but no flows/calendar catalyst.
+3. C — strong flows figure, wrong day for it to act.
+4. D — sharp capitulation twist, sentiment rather than a catalyst.
+5. E — two catalysts, inferred miner mechanism.
+6. F — stale macro, repeats the failed $45,380-style bearish call.
+
+PICK: A
+BTC closes Sunday at $46,940: no Sunday ETF session means the $145.81M ETF bid disappears, leaving Saturday's bounce to fade alone under $47,560 resistance.
+Character count: 156 (UTF-8 bytes: 156, all ASCII). Within the 1-160 gate.
